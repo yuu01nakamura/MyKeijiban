@@ -1,0 +1,33 @@
+@charset "UTF-8";
+
+.form-area {
+    margin: 20px 0;
+}
+
+input {
+    display: block;
+    margin-bottom: 15px;
+}
+
+textarea {
+    display: block;
+    margin-bottom: 15px;
+    width: 100%;
+    height: 100px;
+}
+
+button {
+    display: block;
+    margin-bottom: 15px;
+}
+
+.post-card {
+    border: 1px solid #ccc;
+    padding: 15px;
+    margin-bottom: 10px;
+}
+
+.container {
+    max-width: 500px;
+    margin: 0 auto;
+}
